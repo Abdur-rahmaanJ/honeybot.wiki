@@ -1,4 +1,4 @@
-# Welcome to the honeybot wiki! - transfered to https://github.com/honeybotorg/honeybot
+# Welcome to the honeybot wiki! - transfered to github.com/honeybotorg
 
 ### **Description**
 
