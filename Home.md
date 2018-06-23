@@ -1,5 +1,4 @@
-# Welcome to the honeybot wiki! - transfered to https://github.com/honeybotorg
-
+# Welcome to the honeybot wiki!
 ### **Description**
 
 honeybot is a small and very simple python bot based on jeroenbonger's bot template
@@ -7,7 +6,7 @@ honeybot is a small and very simple python bot based on jeroenbonger's bot templ
 ### **Bot features**
 
 currently bot:
-* responds in query / pm
+* responds in query / pm [x]
 * multi-channel
 
 * kicks user upon using swear words
@@ -17,6 +16,7 @@ currently bot:
 * fetches weather
 * sends mail //only send mail if it is your bot as the bot runner will see your private details
 * counts letters in webpage
+* generates username [x]
 
 has custom commands for owners like 
 * join channel
@@ -38,19 +38,24 @@ excluding responses
 
 OWNERS ONLY :
 
-_join channel_  .bot join #channel
+_join channel_  
+`.bot join #channel`
 
-_quit channel_ .bot part #channel
+_quit channel_ 
+`.bot part #channel`
 
-_quit irc_ .bot quit
+_quit irc_ 
+`.bot quit`
 
-_announce_ .bot-announce my message. i am inviting you-#channel //creates fancy msg
+_announce_ 
+`.bot-announce my message. i am inviting you-#channel `
+//creates fancy msg
 
 OTHERS
 
-_weather :_
+_weather_
 
-.wea country place
+`.wea country place`
 
 example : .wea mu port louis 
 
@@ -58,33 +63,35 @@ for port louis, mauritius
 
 _mail :_ //only send mail if it is your bot as the bot runner will see your private details
 
-.mail # addressfrom # addressto # subject # body # password # smtp # smtp port
+`.mail # addressfrom # addressto # subject # body # password # smtp # smtp port`
 
 example : .mail # myemail@gmail.com # somemail@somedomain.com # urgent # how is your health? # supersecret # smtp.gmail.com # 587
 
 _sine :_
 
-.sin 34
+`.sin 34`
 
 _cosine :_
 
-.cos 45
+`.cos 45`
 
 _square root :_
 
-.sqr 34
+`.sqr 34`
 
 _random number :_
 
-.rand 3 56 //generates a random number from 3 to 56 inclusive
+`.rand 3 56` 
+//generates a random number from 3 to 56 inclusive
 
 _multiplication table :_
 
-.table 2 40 //multiplies 2 up to 40
+`.table 2 40 `
+//multiplies 2 up to 40
 
 graphics :
 
-.pr
+`.pr`
 
 example : .pr railway 
 
