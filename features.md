@@ -1,2 +1,30 @@
 
 
+current features:
+
+* responds in query / pm [x]
+* multi-channel
+
+* kicks user upon using swear words
+* provides responses based upon specific questions
+* sniffs conversation and says something
+
+|||
+* fetches weather
+* sends mail //only send mail if it is your bot as the bot runner will see your private details
+* generates username [x]
+
+|||
+* join channel
+* quit channel
+* quit irc
+* announcement
+
+
+* calculates expressions [x]
+* calculates soh can toa [x]
+
+* tell jokes [x]
+* generates text-based graphical representations of objects
+
+
