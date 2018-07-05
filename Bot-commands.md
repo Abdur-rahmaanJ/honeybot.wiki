@@ -1,5 +1,3 @@
-# **Bot commands**
-
 ### username inspiration
 ~~~
 .uname
