@@ -34,7 +34,7 @@ current features:
 
 # **Bot commands**
 
-### username
+### username inspiration
 ~~~
 .uname
 ~~~~
@@ -47,5 +47,10 @@ current features:
 ### sine
 ~~~
 .sin 1
+~~~~
+
+### jokes
+~~~
+.joke
 ~~~~
 
