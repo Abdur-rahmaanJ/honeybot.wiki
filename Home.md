@@ -1,5 +1,9 @@
 # Welcome to the honeybot wiki!
 ### **Description**
 
-honeybot is a small and very simple python bot based on jeroenbonger's bot template
+honeybot has evolved to become an irc bot complete with plugins system
+
+[[ COMMANDS ]](https://github.com/Abdur-rahmaanJ/honeybot/wiki/commands)
+
+[[ FEATURES ]](https://github.com/Abdur-rahmaanJ/honeybot/wiki/features)
 
